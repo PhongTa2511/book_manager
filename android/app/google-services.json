@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "837884046808",
+    "project_id": "book-manager-project",
+    "storage_bucket": "book-manager-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837884046808:android:f36509b622067fbd0156ad",
+        "android_client_info": {
+          "package_name": "com.example.book_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiSARNO4Wn5BHZvlDFyOhv2Wpof4_vY_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
